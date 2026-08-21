@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistemas Operativos - Inicio</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            background-color: #0b0f14;
+            color: #00ffcc;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            text-align: center;
+        }
+        .container {
+            border: 1px solid #00ffcc44;
+            background: #111822;
+            padding: 40px;
+            border-radius: 8px;
+            box-shadow: 0 0 20px rgba(0, 255, 204, 0.15);
+            max-width: 500px;
+            width: 90%;
+        }
+        .tag {
+            font-size: 0.85rem;
+            letter-spacing: 2px;
+            color: #58a6ff;
+            margin-bottom: 12px;
+            text-transform: uppercase;
+        }
+        h1 {
+            font-size: 1.8rem;
+            color: #ffffff;
+            margin-bottom: 25px;
+            letter-spacing: 1px;
+        }
+        button {
+            background: transparent;
+            color: #00ffcc;
+            border: 2px solid #00ffcc;
+            padding: 14px 28px;
+            font-size: 1rem;
+            font-weight: bold;
+            letter-spacing: 1px;
+            border-radius: 4px;
+            cursor: pointer;
+            transition: all 0.2s ease-in-out;
+            text-transform: uppercase;
+        }
+        button:hover {
+            background: #00ffcc;
+            color: #0b0f14;
+            box-shadow: 0 0 15px #00ffcc;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="tag">OS://SISTEMA.EXE</div>
+        <h1>Sistemas Operativos</h1>
+        <button onclick="abrirTodo()">Abrir ambas páginas</button>
+    </div>
+
+    <script>
+        function abrirTodo() {
+            window.open('evolucion-historica.html', '_blank');
+            window.open('funciones-caracteristicas.html', '_blank');
+        }
+    </script>
+
+</body>
+</html>
